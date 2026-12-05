@@ -1,0 +1,127 @@
+{
+  "url": "https://www.biznizglobal.com/contact",
+  "title": "Contact Us | Bizniz",
+  "description": "Get in touch with Bizniz for custom social media growth packages. Instagram, Facebook & LinkedIn followers. Quick response within 24 hours. Call +91 9003012834 or email contact@biznizglobal.com.",
+  "headings": [
+    {
+      "tag": "H3",
+      "text": "Get in touch using the form below or contact us directly."
+    },
+    {
+      "tag": "H3",
+      "text": "Address"
+    },
+    {
+      "tag": "H3",
+      "text": "Email"
+    },
+    {
+      "tag": "H3",
+      "text": "Call Us"
+    },
+    {
+      "tag": "H2",
+      "text": "Take Your Social Media to the Next Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "",
+      "class": "pt-20",
+      "heading": "Get in touch using the form below or contact us directly.",
+      "text": "Get in touch using the form below or contact us directly. Bizniz respects your privacy and will only use your information to provide the assistance you need. Send"
+    },
+    {
+      "id": "",
+      "class": "py-20 bg-dark-surface",
+      "heading": "Address",
+      "text": "Address No 612, 6th floor, EA Chambers tower II, WHITES Road royapettah, Chennai, Tamilnadu, 600002 Email contact@biznizglobal.com Call Us +91 9003012834"
+    },
+    {
+      "id": "",
+      "class": "pt-20",
+      "text": ""
+    },
+    {
+      "id": "",
+      "class": "py-24 bg-dark-bg relative overflow-hidden",
+      "heading": "Take Your Social Media to the Next Level",
+      "text": "READY TO GROW? Take Your Social Media to the Next Level Join hundreds of satisfied customers who have grown their social media presence with us. Start today and see real results. Get Started Now View All Packages 100% Organic Growth Safe & Secure 24-48h Delivery Money-Back Guarantee"
+    }
+  ],
+  "mainText": "Bizniz Services Pricing Contact Get Started Get in touch using the form below or contact us directly. Bizniz respects your privacy and will only use your information to provide the assistance you need. Send Address No 612, 6th floor, EA Chambers tower II, WHITES Road royapettah, Chennai, Tamilnadu, 600002 Email contact@biznizglobal.com Call Us +91 9003012834 READY TO GROW? Take Your Social Media to the Next Level Join hundreds of satisfied customers who have grown their social media presence with us. Start today and see real results. Get Started Now View All Packages 100% Organic Growth Safe & Secure 24-48h Delivery Money-Back Guarantee Bizniz Your trusted partner for organic social media growth. We help businesses and influencers grow their Instagram, Facebook & LinkedIn presence with real followers. Services Instagram Followers Facebook Followers LinkedIn Followers Digital Marketing Custom Packages Get In Touch Have questions about our services? Need a custom package? We're here to help you grow. Contact Us → Safe & Trusted Service © 2026 Bizniz. All Rights Reserved. Privacy Policy • Terms & Conditions • Refund Policy",
+  "links": [
+    "https://www.biznizglobal.com/",
+    "https://www.biznizglobal.com/#services",
+    "https://www.biznizglobal.com/#pricing",
+    "https://www.biznizglobal.com/contact",
+    "mailto:contact@biznizglobal.com",
+    "tel:+919003012834",
+    "https://www.biznizglobal.com/contact#pricing",
+    "https://www.biznizglobal.com/contact#",
+    "https://www.biznizglobal.com/privacy-policy",
+    "https://www.biznizglobal.com/terms-and-conditions",
+    "https://www.biznizglobal.com/refund-policy"
+  ],
+  "images": [
+    {
+      "alt": "Bizniz Followers",
+      "src": "https://www.biznizglobal.com/_next/image?url=%2Fimages%2Flogo.png&w=128&q=75",
+      "width": 64,
+      "height": 110
+    },
+    {
+      "alt": "business-contact",
+      "src": "https://www.biznizglobal.com/_next/image?url=%2Fimages%2Fbusiness-contact.jpg&w=2048&q=75",
+      "width": 690,
+      "height": 460
+    },
+    {
+      "alt": "Bizniz Followers",
+      "src": "https://www.biznizglobal.com/_next/image?url=%2Fimages%2Flogo.png&w=128&q=75",
+      "width": 64,
+      "height": 110
+    }
+  ],
+  "formControls": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "placeholder": "Name",
+      "required": false,
+      "text": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "email",
+      "name": "",
+      "placeholder": "Email",
+      "required": false,
+      "text": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "placeholder": "Phone",
+      "required": false,
+      "text": ""
+    },
+    {
+      "tag": "TEXTAREA",
+      "type": "textarea",
+      "name": "",
+      "placeholder": "Message",
+      "required": false,
+      "text": ""
+    },
+    {
+      "tag": "BUTTON",
+      "type": "submit",
+      "name": "",
+      "text": "Send"
+    }
+  ],
+  "bodyBg": "rgb(10, 10, 10)"
+}

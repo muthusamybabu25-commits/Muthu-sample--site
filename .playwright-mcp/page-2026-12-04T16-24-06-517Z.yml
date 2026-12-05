@@ -1,0 +1,109 @@
+- generic [active] [ref=f23e1]:
+  - main [ref=f23e2]:
+    - navigation [ref=f23e3]:
+      - generic [ref=f23e4]:
+        - link "Bizniz Followers Bizniz" [ref=f23e5] [cursor=pointer]:
+          - /url: /
+          - img "Bizniz Followers" [ref=f23e6]
+          - generic [ref=f23e7]: Bizniz
+        - generic [ref=f23e8]:
+          - link "Services" [ref=f23e9] [cursor=pointer]:
+            - /url: /#services
+          - link "Pricing" [ref=f23e10] [cursor=pointer]:
+            - /url: /#pricing
+          - link "Contact" [ref=f23e11] [cursor=pointer]:
+            - /url: /contact
+          - link "Get Started" [ref=f23e12] [cursor=pointer]:
+            - /url: /contact
+    - generic [ref=f23e15]:
+      - generic [ref=f23e16]:
+        - generic [ref=f23e17]:
+          - heading "Get in touch using the form below or contact us directly." [level=3] [ref=f23e18]
+          - paragraph [ref=f23e19]: Bizniz respects your privacy and will only use your information to provide the assistance you need.
+        - generic [ref=f23e22]:
+          - textbox "Name" [ref=f23e24]
+          - textbox "Email" [ref=f23e26]
+          - textbox "Phone" [ref=f23e28]
+          - textbox "Message" [ref=f23e30]
+          - button "Send" [ref=f23e32] [cursor=pointer]
+      - img "business-contact" [ref=f23e36]
+    - generic [ref=f23e39]:
+      - generic [ref=f23e45]:
+        - heading "Address" [level=3] [ref=f23e46]
+        - paragraph [ref=f23e47]: No 612, 6th floor, EA Chambers tower II, WHITES Road royapettah, Chennai, Tamilnadu, 600002
+      - generic [ref=f23e53]:
+        - heading "Email" [level=3] [ref=f23e54]
+        - link "contact@biznizglobal.com" [ref=f23e55] [cursor=pointer]:
+          - /url: mailto:contact@biznizglobal.com
+      - generic [ref=f23e62]:
+        - heading "Call Us" [level=3] [ref=f23e63]
+        - link "+91 9003012834" [ref=f23e64] [cursor=pointer]:
+          - /url: tel:+919003012834
+    - iframe [ref=f23e66]
+    - generic [ref=f23e72]:
+      - generic [ref=f23e73]: Ready to Grow?
+      - heading "Take Your Social Media to the Next Level" [level=2] [ref=f23e79]
+      - paragraph [ref=f23e80]: Join hundreds of satisfied customers who have grown their social media presence with us. Start today and see real results.
+      - generic [ref=f23e81]:
+        - link "Get Started Now" [ref=f23e82] [cursor=pointer]:
+          - /url: /contact
+        - link "View All Packages" [ref=f23e85] [cursor=pointer]:
+          - /url: "#pricing"
+      - generic [ref=f23e86]:
+        - generic [ref=f23e87]: 100% Organic Growth
+        - generic [ref=f23e90]: Safe & Secure
+        - generic [ref=f23e93]: 24-48h Delivery
+        - generic [ref=f23e96]: Money-Back Guarantee
+    - generic [ref=f23e99]:
+      - generic [ref=f23e101]:
+        - generic [ref=f23e102]:
+          - link "Bizniz Followers Bizniz" [ref=f23e103] [cursor=pointer]:
+            - /url: /
+            - img "Bizniz Followers" [ref=f23e104]
+            - generic [ref=f23e105]: Bizniz
+          - paragraph [ref=f23e106]: Your trusted partner for organic social media growth. We help businesses and influencers grow their Instagram, Facebook & LinkedIn presence with real followers.
+          - generic [ref=f23e107]:
+            - link "Instagram" [ref=f23e108] [cursor=pointer]:
+              - /url: "#"
+            - link "Facebook" [ref=f23e113] [cursor=pointer]:
+              - /url: "#"
+            - link "LinkedIn" [ref=f23e116] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f23e121]:
+          - heading "Services" [level=4] [ref=f23e122]
+          - list [ref=f23e123]:
+            - listitem [ref=f23e124]:
+              - link "Instagram Followers" [ref=f23e125] [cursor=pointer]:
+                - /url: /#pricing
+            - listitem [ref=f23e126]:
+              - link "Facebook Followers" [ref=f23e127] [cursor=pointer]:
+                - /url: /#pricing
+            - listitem [ref=f23e128]:
+              - link "LinkedIn Followers" [ref=f23e129] [cursor=pointer]:
+                - /url: /#pricing
+            - listitem [ref=f23e130]:
+              - link "Digital Marketing" [ref=f23e131] [cursor=pointer]:
+                - /url: /#pricing
+            - listitem [ref=f23e132]:
+              - link "Custom Packages" [ref=f23e133] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=f23e134]:
+          - heading "Get In Touch" [level=4] [ref=f23e135]
+          - paragraph [ref=f23e136]: Have questions about our services? Need a custom package? We're here to help you grow.
+          - link "Contact Us →" [ref=f23e137] [cursor=pointer]:
+            - /url: /contact
+            - text: Contact Us
+            - generic [ref=f23e138]: →
+          - generic [ref=f23e139]: Safe & Trusted Service
+      - generic [ref=f23e144]:
+        - paragraph [ref=f23e145]: © 2026 Bizniz. All Rights Reserved.
+        - generic [ref=f23e146]:
+          - link "Privacy Policy" [ref=f23e147] [cursor=pointer]:
+            - /url: /privacy-policy
+          - generic [ref=f23e148]: •
+          - link "Terms & Conditions" [ref=f23e149] [cursor=pointer]:
+            - /url: /terms-and-conditions
+          - generic [ref=f23e150]: •
+          - link "Refund Policy" [ref=f23e151] [cursor=pointer]:
+            - /url: /refund-policy
+  - alert [ref=f23e152]

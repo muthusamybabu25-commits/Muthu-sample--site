@@ -1,0 +1,123 @@
+{
+  "url": "https://www.biznizglobal.com/checkout?platform=instagram&followers=70&price=%E2%82%B9100",
+  "title": "Checkout | Bizniz",
+  "description": "Complete your order for real organic social media followers. Secure checkout for Instagram, Facebook & LinkedIn growth packages.",
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Complete Your Order"
+    },
+    {
+      "tag": "H2",
+      "text": "1\nYour Details"
+    },
+    {
+      "tag": "H2",
+      "text": "2\nCoupon Code\n(optional)"
+    },
+    {
+      "tag": "H2",
+      "text": "3\nConfirm & Place Order"
+    },
+    {
+      "tag": "H2",
+      "text": "Order Summary"
+    }
+  ],
+  "sections": [
+    {
+      "id": "",
+      "class": "pt-28 pb-20",
+      "heading": "Complete Your Order",
+      "text": "Pricing Checkout Complete Your Order 1 Your Details Full Name * Email Address * Phone Number * Instagram Username * 2 Coupon Code (optional) Apply 3 Confirm & Place Order I agree to the Terms & Conditions and Privacy Policy. I understand that delivery takes 24–48 hours. Place Order — ₹100 Secure Checkout Your data is safe Order Summary Instagram Followers Organic Growth Package Platform Instagram Followers 70 Delivery 24–48 hours Package Price ₹100 Total ₹100 100% Organic Followers No Password Required 24-48 Hour Delivery Money-Back Guarantee"
+    }
+  ],
+  "mainText": "Bizniz Services Pricing Contact Get Started Pricing Checkout Complete Your Order 1 Your Details Full Name * Email Address * Phone Number * Instagram Username * 2 Coupon Code (optional) Apply 3 Confirm & Place Order I agree to the Terms & Conditions and Privacy Policy. I understand that delivery takes 24–48 hours. Place Order — ₹100 Secure Checkout Your data is safe Order Summary Instagram Followers Organic Growth Package Platform Instagram Followers 70 Delivery 24–48 hours Package Price ₹100 Total ₹100 100% Organic Followers No Password Required 24-48 Hour Delivery Money-Back Guarantee Bizniz Your trusted partner for organic social media growth. We help businesses and influencers grow their Instagram, Facebook & LinkedIn presence with real followers. Services Instagram Followers Facebook Followers LinkedIn Followers Digital Marketing Custom Packages Get In Touch Have questions about our services? Need a custom package? We're here to help you grow. Contact Us → Safe & Trusted Service © 2026 Bizniz. All Rights Reserved. Privacy Policy • Terms & Conditions • Refund Policy",
+  "links": [
+    "https://www.biznizglobal.com/",
+    "https://www.biznizglobal.com/#services",
+    "https://www.biznizglobal.com/#pricing",
+    "https://www.biznizglobal.com/contact",
+    "https://www.biznizglobal.com/checkout?platform=instagram&followers=70&price=%E2%82%B9100#",
+    "https://www.biznizglobal.com/privacy-policy",
+    "https://www.biznizglobal.com/terms-and-conditions",
+    "https://www.biznizglobal.com/refund-policy"
+  ],
+  "images": [
+    {
+      "alt": "Bizniz Followers",
+      "src": "https://www.biznizglobal.com/_next/image?url=%2Fimages%2Flogo.png&w=128&q=75",
+      "width": 64,
+      "height": 110
+    },
+    {
+      "alt": "Bizniz Followers",
+      "src": "https://www.biznizglobal.com/_next/image?url=%2Fimages%2Flogo.png&w=128&q=75",
+      "width": 64,
+      "height": 110
+    }
+  ],
+  "formControls": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "placeholder": "John Doe",
+      "required": false,
+      "text": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "email",
+      "name": "",
+      "placeholder": "john@example.com",
+      "required": false,
+      "text": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "tel",
+      "name": "",
+      "placeholder": "+91 98765 43210",
+      "required": false,
+      "text": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "placeholder": "@yourusername",
+      "required": false,
+      "text": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "placeholder": "Enter coupon code",
+      "required": false,
+      "text": ""
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "name": "",
+      "text": "Apply"
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "name": "",
+      "placeholder": "",
+      "required": false,
+      "text": ""
+    },
+    {
+      "tag": "BUTTON",
+      "type": "submit",
+      "name": "",
+      "text": "Place Order — ₹100"
+    }
+  ],
+  "bodyBg": "rgb(10, 10, 10)"
+}

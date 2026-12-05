@@ -1,0 +1,169 @@
+- generic [active] [ref=f35e1]:
+  - generic [ref=f35e2]:
+    - banner [ref=f35e3]:
+      - navigation [ref=f35e5]:
+        - link "Inteliplus ERP Logo Inteliplus" [ref=f35e6] [cursor=pointer]:
+          - /url: /
+          - img "Inteliplus ERP Logo" [ref=f35e7]
+          - generic [ref=f35e8]: Inteliplus
+        - generic [ref=f35e9]:
+          - link "Home" [ref=f35e11] [cursor=pointer]:
+            - /url: /
+          - link "About" [ref=f35e13] [cursor=pointer]:
+            - /url: /about
+          - button "Products" [ref=f35e15] [cursor=pointer]
+          - button "Features" [ref=f35e19] [cursor=pointer]
+          - link "Pricing" [ref=f35e23] [cursor=pointer]:
+            - /url: /pricing
+          - link "Contact" [ref=f35e25] [cursor=pointer]:
+            - /url: /contact
+        - link "Book a Demo" [ref=f35e27] [cursor=pointer]:
+          - /url: /contact
+    - main [ref=f35e28]:
+      - generic [ref=f35e31]:
+        - heading "Admission & Enrollment Management" [level=1] [ref=f35e36]
+        - paragraph [ref=f35e37]: Streamline your entire admission process from application to enrollment with our comprehensive admission management system. Reduce paperwork, automate workflows, and provide a seamless experience for applicants and administrators.
+        - generic [ref=f35e38]:
+          - link "Book a Demo" [ref=f35e39] [cursor=pointer]:
+            - /url: /contact
+          - link "View All Features" [ref=f35e40] [cursor=pointer]:
+            - /url: /features
+      - generic [ref=f35e42]:
+        - generic [ref=f35e43]:
+          - heading "Key Capabilities" [level=2] [ref=f35e44]
+          - paragraph [ref=f35e45]: Our admission management system offers a complete suite of tools designed to simplify the entire admission lifecycle
+        - generic [ref=f35e46]:
+          - generic [ref=f35e48]:
+            - heading "Online Application Portal" [level=3] [ref=f35e49]
+            - paragraph [ref=f35e50]: Allow students to apply online with our intuitive application forms. Collect all necessary information, documents, and application fees in one place.
+          - generic [ref=f35e52]:
+            - heading "Document Verification System" [level=3] [ref=f35e53]
+            - paragraph [ref=f35e54]: Automatically verify submitted documents with AI-powered validation. Flag suspicious documents for manual review while fast-tracking verified ones.
+          - generic [ref=f35e56]:
+            - heading "Admission Workflow Automation" [level=3] [ref=f35e57]
+            - paragraph [ref=f35e58]: Customize multi-stage admission processes with automated approvals, notifications, and status updates at each step.
+          - generic [ref=f35e60]:
+            - heading "Digital Enrollment" [level=3] [ref=f35e61]
+            - paragraph [ref=f35e62]: Convert approved applicants to enrolled students with a single click. Automatically generate student IDs, create accounts, and assign classes.
+          - generic [ref=f35e64]:
+            - heading "Batch Management" [level=3] [ref=f35e65]
+            - paragraph [ref=f35e66]: Organize students into batches, sections, and groups. Balance class sizes and optimize resource allocation based on enrollment data.
+          - generic [ref=f35e68]:
+            - heading "Fee Scheduling" [level=3] [ref=f35e69]
+            - paragraph [ref=f35e70]: Automatically create fee schedules for new students based on their program, scholarships, and financial aid packages.
+          - generic [ref=f35e72]:
+            - heading "Document Repository" [level=3] [ref=f35e73]
+            - paragraph [ref=f35e74]: Maintain a secure digital archive of all student documents from application through graduation, accessible to authorized personnel only.
+          - generic [ref=f35e76]:
+            - heading "Status Tracking Dashboard" [level=3] [ref=f35e77]
+            - paragraph [ref=f35e78]: Give applicants real-time visibility into their application status through a dedicated portal, reducing support calls and inquiries.
+      - generic [ref=f35e81]:
+        - generic [ref=f35e82]:
+          - heading "Why Choose Our Admission System?" [level=2] [ref=f35e83]
+          - paragraph [ref=f35e84]: Our admission and enrollment management system is designed to transform the way educational institutions handle the student onboarding process.
+          - generic [ref=f35e85]:
+            - generic [ref=f35e86]: Streamline application processes
+            - generic [ref=f35e91]: Reduce administrative workload
+            - generic [ref=f35e96]: Eliminate paperwork and manual data entry
+            - generic [ref=f35e101]: Improve applicant experience
+            - generic [ref=f35e106]: Track applicant status in real-time
+            - generic [ref=f35e111]: Generate instant admission reports
+            - generic [ref=f35e116]: Customize admission workflows
+            - generic [ref=f35e121]: Ensure compliance with regulations
+          - link "Request a Demo" [ref=f35e127] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=f35e128]:
+          - img "Admission System Dashboard" [ref=f35e129]
+          - generic [ref=f35e130]:
+            - heading "Powerful Dashboard" [level=3] [ref=f35e131]
+            - paragraph [ref=f35e132]: Get a complete overview of your admission process with our intuitive dashboard that provides real-time insights into application status, enrollment trends, and more.
+      - generic [ref=f35e134]:
+        - generic [ref=f35e135]:
+          - heading "Perfect For All Educational Institutions" [level=2] [ref=f35e136]
+          - paragraph [ref=f35e137]: Our admission system is designed to work for educational institutions of all sizes and types
+        - generic [ref=f35e138]:
+          - tablist [ref=f35e139]:
+            - tab "Schools" [selected] [ref=f35e140] [cursor=pointer]
+            - tab "Colleges" [ref=f35e148] [cursor=pointer]
+            - tab "Universities" [ref=f35e154] [cursor=pointer]
+          - tabpanel "Schools" [ref=f35e163]:
+            - heading "School Admission Management" [level=3] [ref=f35e164]
+            - paragraph [ref=f35e165]: Simplify K-12 admissions with age-appropriate online forms, parent portals, and streamlined document collection. Manage class assignments and track enrollment metrics for primary and secondary schools.
+            - list [ref=f35e166]:
+              - listitem [ref=f35e167]:
+                - generic [ref=f35e171]: Parent-friendly interfaces
+              - listitem [ref=f35e172]:
+                - generic [ref=f35e176]: Age verification tools
+              - listitem [ref=f35e177]:
+                - generic [ref=f35e181]: Class capacity management
+              - listitem [ref=f35e182]:
+                - generic [ref=f35e186]: Family relationship tracking
+      - generic [ref=f35e189]:
+        - heading "Ready to Transform Your Admission Process?" [level=2] [ref=f35e190]
+        - paragraph [ref=f35e191]: Join hundreds of educational institutions that have streamlined their admission process with Inteliplus ERP.
+        - generic [ref=f35e192]:
+          - link "Book a Demo" [ref=f35e193] [cursor=pointer]:
+            - /url: /contact
+          - link "Explore Other Features" [ref=f35e194] [cursor=pointer]:
+            - /url: /features
+    - contentinfo [ref=f35e195]:
+      - generic [ref=f35e196]:
+        - generic [ref=f35e197]:
+          - generic [ref=f35e198]:
+            - link "Inteliplus ERP Logo Inteliplus" [ref=f35e199] [cursor=pointer]:
+              - /url: /
+              - img "Inteliplus ERP Logo" [ref=f35e200]
+              - generic [ref=f35e201]: Inteliplus
+            - paragraph [ref=f35e202]: A complete solution for school, college, and university management streamlined, automated, and AI-powered!
+          - generic [ref=f35e203]:
+            - heading "Quick Links" [level=3] [ref=f35e204]
+            - list [ref=f35e205]:
+              - listitem [ref=f35e206]:
+                - link "Home" [ref=f35e207] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=f35e208]:
+                - link "About Us" [ref=f35e209] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=f35e210]:
+                - link "Our Products" [ref=f35e211] [cursor=pointer]:
+                  - /url: /products
+              - listitem [ref=f35e212]:
+                - link "Features" [ref=f35e213] [cursor=pointer]:
+                  - /url: /features
+              - listitem [ref=f35e214]:
+                - link "Contact" [ref=f35e215] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=f35e216]:
+            - heading "Products" [level=3] [ref=f35e217]
+            - list [ref=f35e218]:
+              - listitem [ref=f35e219]:
+                - link "School Management" [ref=f35e220] [cursor=pointer]:
+                  - /url: /products#school
+              - listitem [ref=f35e221]:
+                - link "College Management" [ref=f35e222] [cursor=pointer]:
+                  - /url: /products#college
+              - listitem [ref=f35e223]:
+                - link "University Management" [ref=f35e224] [cursor=pointer]:
+                  - /url: /products#university
+              - listitem [ref=f35e225]:
+                - link "All Features" [ref=f35e226] [cursor=pointer]:
+                  - /url: /features
+              - listitem [ref=f35e227]:
+                - link "Request a Demo" [ref=f35e228] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=f35e234]:
+            - heading "Contact Us" [level=3] [ref=f35e235]
+            - list [ref=f35e236]:
+              - listitem [ref=f35e237]:
+                - generic [ref=f35e241]: 6th floor, EA chambers tower, Whites Rd, Royapettah, Chennai, Tamil Nadu 600002
+              - listitem [ref=f35e242]:
+                - link "sales@inteliplus.in" [ref=f35e243] [cursor=pointer]:
+                  - /url: mailto:sales@inteliplus.in
+        - generic [ref=f35e248]:
+          - paragraph [ref=f35e249]: © 2026 Bizniz Advisory and Consultants Pvt Ltd. All rights reserved.
+          - generic [ref=f35e250]:
+            - link "Privacy Policy" [ref=f35e251] [cursor=pointer]:
+              - /url: /privacy
+            - link "Terms of Service" [ref=f35e252] [cursor=pointer]:
+              - /url: /terms
+  - alert [ref=f35e253]

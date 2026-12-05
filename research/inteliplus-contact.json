@@ -1,0 +1,85 @@
+{
+  "url": "https://www.inteliplus.in/contact",
+  "title": "Inteliplus",
+  "sections": [
+    {
+      "id": "",
+      "heading": "Get in Touch",
+      "text": "Get in Touch Our team is ready to answer your questions about Inteliplus ERP and how it can transform your institution."
+    },
+    {
+      "id": "",
+      "heading": "Contact Information",
+      "text": "Contact Information Email sales@inteliplus.in Office Address 6th floor, EA chambers tower, Whites Rd, Royapettah, Chennai, Tamil Nadu 600002 How We Can Help Schedule a Demo Get a personalized walkthrough of our ERP platform tailored to your institution's needs. Technical Support Our support team is available to help you with any technical queries or issues. Partnership Inquiries Interested in partnering with Inteliplus? We'd love to hear from you. Send Us a Message Full Name Email Address Phone Number Institution Name Inquiry Type Request a Demo Pricing Information Technical Support Partnership Inquiry Other Message Inteliplus is committed to your privacy. By submitting this form, you acknowledge Inteliplus uses your information in accordance with its Privacy Policy. You may unsubscribe from our communications at any time. To opt out, please emailsales@inteliplus.in Send message"
+    },
+    {
+      "id": "pricing",
+      "heading": "Pricing Plans",
+      "text": "Pricing Plans Simple, transparent pricing for institutions of every size. Standard Pay only for the users you need. ₹200/ user / month Per-user pricing Monthly billing Scale up or down any time Book a Demo Enterprise Bundle pricing for larger institutions. ₹10,000/ bundle Flat bundle pricing Suited to multi-campus institutions Tailored onboarding Contact Us"
+    }
+  ],
+  "images": [
+    {
+      "alt": "Inteliplus ERP Logo",
+      "src": "https://www.inteliplus.in/_next/image?url=%2Flogo.png&w=16&q=75"
+    },
+    {
+      "alt": "Inteliplus ERP Logo",
+      "src": "https://www.inteliplus.in/_next/image?url=%2Flogo.png&w=16&q=75"
+    }
+  ],
+  "forms": [
+    {
+      "method": "get",
+      "action": "https://www.inteliplus.in/contact",
+      "fields": [
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "name": "name",
+          "placeholder": "John Doe",
+          "required": true
+        },
+        {
+          "tag": "INPUT",
+          "type": "email",
+          "name": "email",
+          "placeholder": "john@example.com",
+          "required": true
+        },
+        {
+          "tag": "INPUT",
+          "type": "tel",
+          "name": "phone",
+          "placeholder": "+91 9876543210",
+          "required": true
+        },
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "name": "institution",
+          "placeholder": "Harvard University",
+          "required": true
+        },
+        {
+          "tag": "SELECT",
+          "type": "select-one",
+          "name": "inquiry",
+          "required": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "type": "textarea",
+          "name": "message",
+          "placeholder": "Tell us how we can help you...",
+          "required": true
+        },
+        {
+          "tag": "BUTTON",
+          "type": "submit",
+          "name": ""
+        }
+      ]
+    }
+  ]
+}

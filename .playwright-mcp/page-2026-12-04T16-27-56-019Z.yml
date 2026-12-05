@@ -1,0 +1,364 @@
+- generic [active] [ref=f51e1]:
+  - generic [ref=f51e2]:
+    - banner [ref=f51e3]:
+      - navigation [ref=f51e5]:
+        - link "Inteliplus ERP Logo Inteliplus" [ref=f51e6] [cursor=pointer]:
+          - /url: /
+          - img "Inteliplus ERP Logo" [ref=f51e7]
+          - generic [ref=f51e8]: Inteliplus
+        - generic [ref=f51e9]:
+          - link "Home" [ref=f51e11] [cursor=pointer]:
+            - /url: /
+          - link "About" [ref=f51e13] [cursor=pointer]:
+            - /url: /about
+          - button "Products" [ref=f51e15] [cursor=pointer]
+          - button "Features" [ref=f51e19] [cursor=pointer]
+          - link "Pricing" [ref=f51e23] [cursor=pointer]:
+            - /url: /pricing
+          - link "Contact" [ref=f51e25] [cursor=pointer]:
+            - /url: /contact
+        - link "Book a Demo" [ref=f51e27] [cursor=pointer]:
+          - /url: /contact
+    - main [ref=f51e28]:
+      - generic [ref=f51e32]:
+        - generic [ref=f51e33]:
+          - generic [ref=f51e34]: All-in-One ERP Solution
+          - heading "Complete ERP for Educational Institutions" [level=1] [ref=f51e36]
+          - paragraph [ref=f51e37]: A complete solution for school, college, and university management streamlined, automated, and AI-powered!
+          - generic [ref=f51e38]:
+            - link "Book a Free Demo" [ref=f51e39] [cursor=pointer]:
+              - /url: /contact
+            - link "Explore Features" [ref=f51e40] [cursor=pointer]:
+              - /url: /features
+        - generic [ref=f51e42]:
+          - img "ERP Dashboard" [ref=f51e44]
+          - generic [ref=f51e45]:
+            - generic [ref=f51e46]:
+              - generic [ref=f51e47]: Fees
+              - generic [ref=f51e48]: +12%
+            - paragraph [ref=f51e51]: Collection rate
+          - generic [ref=f51e52]:
+            - generic [ref=f51e53]: Attendance
+            - paragraph [ref=f51e56]: 94.5%
+      - generic [ref=f51e58]:
+        - generic [ref=f51e59]:
+          - heading "Comprehensive Features for Educational Excellence" [level=2] [ref=f51e60]
+          - paragraph [ref=f51e61]: Our platform offers a complete suite of tools designed specifically for educational institutions of all sizes.
+        - generic [ref=f51e62]:
+          - generic [ref=f51e63]:
+            - heading "Admission & Enrollment" [level=3] [ref=f51e67]
+            - paragraph [ref=f51e68]: Streamlined application process with online forms and automated screening.
+            - link "Learn more" [ref=f51e69] [cursor=pointer]:
+              - /url: /features/admission
+          - generic [ref=f51e72]:
+            - heading "Fees & Payment" [level=3] [ref=f51e76]
+            - paragraph [ref=f51e77]: Simplified billing with multiple payment options and financial tracking.
+            - link "Learn more" [ref=f51e78] [cursor=pointer]:
+              - /url: /features/fees
+          - generic [ref=f51e81]:
+            - heading "Student Management" [level=3] [ref=f51e86]
+            - paragraph [ref=f51e87]: Complete student lifecycle management with performance tracking.
+            - link "Learn more" [ref=f51e88] [cursor=pointer]:
+              - /url: /features/student
+          - generic [ref=f51e91]:
+            - heading "Staff & HR" [level=3] [ref=f51e105]
+            - paragraph [ref=f51e106]: Comprehensive staff records, attendance and performance management.
+            - link "Learn more" [ref=f51e107] [cursor=pointer]:
+              - /url: /features/staff
+          - generic [ref=f51e110]:
+            - heading "Exams & Results" [level=3] [ref=f51e115]
+            - paragraph [ref=f51e116]: Automated exam scheduling, grading and result publication.
+            - link "Learn more" [ref=f51e117] [cursor=pointer]:
+              - /url: /features/exams
+          - generic [ref=f51e120]:
+            - heading "Transport & GPS" [level=3] [ref=f51e126]
+            - paragraph [ref=f51e127]: Real-time bus tracking and route optimization for student safety.
+            - link "Learn more" [ref=f51e128] [cursor=pointer]:
+              - /url: /features/transport
+          - generic [ref=f51e131]:
+            - heading "Attendance" [level=3] [ref=f51e135]
+            - paragraph [ref=f51e136]: Multi-method attendance tracking with comprehensive reporting.
+            - link "Learn more" [ref=f51e137] [cursor=pointer]:
+              - /url: /features/attendance
+          - generic [ref=f51e140]:
+            - heading "Institution Admin" [level=3] [ref=f51e147]
+            - paragraph [ref=f51e148]: Powerful dashboard with AI insights and role-based access control.
+            - link "Learn more" [ref=f51e149] [cursor=pointer]:
+              - /url: /features/admin
+      - generic [ref=f51e153]:
+        - generic [ref=f51e154]:
+          - heading "Cloud-Based ERP Software" [level=2] [ref=f51e155]
+          - paragraph [ref=f51e156]: Experience the power of cloud computing with our state-of-the-art ERP solution designed for educational institutions.
+        - generic [ref=f51e157]:
+          - generic [ref=f51e158]:
+            - heading "Cloud Storage" [level=3] [ref=f51e163]
+            - paragraph [ref=f51e164]: Store all your data securely in the cloud with unlimited access from anywhere.
+          - generic [ref=f51e165]:
+            - heading "Real-time Analytics" [level=3] [ref=f51e170]
+            - paragraph [ref=f51e171]: Access up-to-date data analytics and reporting without any delays.
+          - generic [ref=f51e172]:
+            - heading "24/7 Availability" [level=3] [ref=f51e178]
+            - paragraph [ref=f51e179]: Access your ERP system anytime, with 99.9% uptime guarantee.
+          - generic [ref=f51e180]:
+            - heading "Secure Infrastructure" [level=3] [ref=f51e185]
+            - paragraph [ref=f51e186]: Bank-grade security protocols to protect your sensitive institutional data.
+          - generic [ref=f51e187]:
+            - heading "Global Access" [level=3] [ref=f51e193]
+            - paragraph [ref=f51e194]: Access from anywhere in the world using any internet-connected device.
+          - generic [ref=f51e195]:
+            - heading "Multi-device Support" [level=3] [ref=f51e200]
+            - paragraph [ref=f51e201]: Seamlessly switch between desktop, tablet, and mobile devices.
+        - generic [ref=f51e203]:
+          - generic [ref=f51e204]:
+            - heading "Why Choose Cloud-Based ERP?" [level=3] [ref=f51e205]
+            - list [ref=f51e206]:
+              - listitem [ref=f51e207]:
+                - generic [ref=f51e208]: ✓
+                - paragraph [ref=f51e210]: Lower Total Cost of Ownership - No expensive hardware or maintenance costs
+              - listitem [ref=f51e211]:
+                - generic [ref=f51e212]: ✓
+                - paragraph [ref=f51e214]: Easy Scalability - Grow your system as your institution expands
+              - listitem [ref=f51e215]:
+                - generic [ref=f51e216]: ✓
+                - paragraph [ref=f51e218]: Automatic Updates - Always stay on the latest version without IT involvement
+              - listitem [ref=f51e219]:
+                - generic [ref=f51e220]: ✓
+                - paragraph [ref=f51e222]: Disaster Recovery - Built-in backup and recovery systems
+          - img "Cloud computing" [ref=f51e225]
+      - generic [ref=f51e227]:
+        - generic [ref=f51e228]:
+          - heading "Applications" [level=2] [ref=f51e229]
+          - paragraph [ref=f51e230]: Our ERP solution adapts to the unique needs of different educational institutions
+        - generic [ref=f51e231]:
+          - generic [ref=f51e232]:
+            - generic [ref=f51e233]:
+              - img "K-12 Schools" [ref=f51e234]
+              - heading "K-12 Schools" [level=3] [ref=f51e243]
+            - generic [ref=f51e244]:
+              - paragraph [ref=f51e245]: Manage the complete student lifecycle, from admission to graduation. Track academic progress, attendance, fees, and more.
+              - link "Learn how we can help" [ref=f51e246] [cursor=pointer]:
+                - /url: /contact
+          - generic [ref=f51e247]:
+            - generic [ref=f51e248]:
+              - img "Higher Education" [ref=f51e249]
+              - heading "Higher Education" [level=3] [ref=f51e256]
+            - generic [ref=f51e257]:
+              - paragraph [ref=f51e258]: Streamline university operations with our comprehensive suite of tools for campus management, academic affairs, and student services.
+              - link "Learn how we can help" [ref=f51e259] [cursor=pointer]:
+                - /url: /contact
+          - generic [ref=f51e260]:
+            - generic [ref=f51e261]:
+              - img "Training Institutes" [ref=f51e262]
+              - heading "Training Institutes" [level=3] [ref=f51e268]
+            - generic [ref=f51e269]:
+              - paragraph [ref=f51e270]: Perfect for coaching centers and training institutes to manage courses, batches, instructors, and student progress tracking.
+              - link "Learn how we can help" [ref=f51e271] [cursor=pointer]:
+                - /url: /contact
+      - generic [ref=f51e273]:
+        - generic [ref=f51e274]:
+          - heading "Product Suite" [level=2] [ref=f51e275]
+          - paragraph [ref=f51e276]: Our comprehensive range of products designed for various educational institutions
+        - generic [ref=f51e277]:
+          - generic [ref=f51e278]:
+            - generic [ref=f51e279]:
+              - heading "Campus Pro" [level=3] [ref=f51e284]
+              - paragraph [ref=f51e285]: Complete solution for managing university campuses, departments, facilities and faculty.
+            - list [ref=f51e287]:
+              - listitem [ref=f51e288]: Multi-campus support
+              - listitem [ref=f51e291]: Department management
+              - listitem [ref=f51e294]: Faculty scheduling
+              - listitem [ref=f51e297]: Resource allocation
+            - link "Learn More" [ref=f51e301] [cursor=pointer]:
+              - /url: /products#campus-pro
+          - generic [ref=f51e302]:
+            - generic [ref=f51e303]:
+              - heading "School Manager" [level=3] [ref=f51e308]
+              - paragraph [ref=f51e309]: Tailored for K-12 schools with integrated administration, academic and financial modules.
+            - list [ref=f51e311]:
+              - listitem [ref=f51e312]: Academic planning
+              - listitem [ref=f51e315]: Parent portal
+              - listitem [ref=f51e318]: Report card generator
+              - listitem [ref=f51e321]: Event scheduler
+            - link "View Details" [ref=f51e325] [cursor=pointer]:
+              - /url: /products#school-manager
+          - generic [ref=f51e326]:
+            - generic [ref=f51e327]:
+              - heading "Learning Hub" [level=3] [ref=f51e331]
+              - paragraph [ref=f51e332]: Our LMS solution that integrates seamlessly with our ERP for complete educational ecosystem.
+            - list [ref=f51e334]:
+              - listitem [ref=f51e335]: Course creator
+              - listitem [ref=f51e338]: Assessment tools
+              - listitem [ref=f51e341]: Discussion forums
+              - listitem [ref=f51e344]: Content library
+            - link "Explore Features" [ref=f51e348] [cursor=pointer]:
+              - /url: /products#learning-hub
+          - generic [ref=f51e349]:
+            - generic [ref=f51e350]:
+              - heading "Admin Console" [level=3] [ref=f51e354]
+              - paragraph [ref=f51e355]: Powerful administrative tools for IT administrators to manage the entire institutional ecosystem.
+            - list [ref=f51e357]:
+              - listitem [ref=f51e358]: User management
+              - listitem [ref=f51e361]: System configuration
+              - listitem [ref=f51e364]: Audit logs
+              - listitem [ref=f51e367]: Integration tools
+            - link "See Specs" [ref=f51e371] [cursor=pointer]:
+              - /url: /products#admin-console
+      - generic [ref=f51e375]:
+        - generic [ref=f51e376]:
+          - heading "Why Educational Institutions Choose Inteliplus" [level=2] [ref=f51e377]
+          - paragraph [ref=f51e378]: Our platform is designed specifically for educational institutions, with features that simplify administration and enhance learning outcomes.
+        - generic [ref=f51e379]:
+          - generic [ref=f51e387]:
+            - heading "Centralized Data Management" [level=3] [ref=f51e388]
+            - paragraph [ref=f51e389]: Store all institutional data in one secure cloud-based platform, accessible anywhere, anytime.
+          - generic [ref=f51e403]:
+            - heading "AI-Powered Analytics" [level=3] [ref=f51e404]
+            - paragraph [ref=f51e405]: Leverage advanced analytics and AI to gain actionable insights and automate routine tasks.
+          - generic [ref=f51e411]:
+            - heading "Seamless Communication" [level=3] [ref=f51e412]
+            - paragraph [ref=f51e413]: Connect parents, teachers, and administrators with real-time updates and messaging.
+          - generic [ref=f51e420]:
+            - heading "Role-Based Access Control" [level=3] [ref=f51e421]
+            - paragraph [ref=f51e422]: Ensure data security with granular permissions and multi-institution support.
+      - generic [ref=f51e424]:
+        - generic [ref=f51e425]:
+          - heading "Enterprise-Grade Security" [level=2] [ref=f51e426]
+          - paragraph [ref=f51e427]: We prioritize the security and privacy of your institution's data with industry-leading protection measures.
+        - generic [ref=f51e430]:
+          - generic [ref=f51e431]:
+            - heading "Data Security" [level=3] [ref=f51e432]
+            - paragraph [ref=f51e433]: Our platform adheres to global data security standards to ensure your data remains protected.
+          - generic [ref=f51e434]:
+            - generic [ref=f51e435]:
+              - heading "End-to-End Encryption" [level=4] [ref=f51e441]
+              - paragraph [ref=f51e442]: All data is encrypted at rest and in transit
+            - generic [ref=f51e443]:
+              - heading "Multi-Factor Authentication" [level=4] [ref=f51e449]
+              - paragraph [ref=f51e450]: Add an extra layer of security for sensitive operations
+            - generic [ref=f51e451]:
+              - heading "Audit Logging" [level=4] [ref=f51e457]
+              - paragraph [ref=f51e458]: Comprehensive activity logging for security audits
+          - generic [ref=f51e463]:
+            - heading "99.9% Uptime Guarantee" [level=4] [ref=f51e464]
+            - paragraph [ref=f51e465]: With redundant systems and continuous monitoring
+      - generic [ref=f51e471]:
+        - generic [ref=f51e472]:
+          - heading "Access Your ERP From Any Device" [level=2] [ref=f51e473]
+          - paragraph [ref=f51e474]: Our responsive design ensures you can manage your institution from desktop, tablet, or mobile with a consistent experience.
+          - generic [ref=f51e475]:
+            - generic [ref=f51e480]:
+              - heading "Native Mobile Apps" [level=3] [ref=f51e481]
+              - paragraph [ref=f51e482]: Dedicated apps for Android and iOS with offline capabilities and push notifications.
+            - generic [ref=f51e487]:
+              - heading "Tablet Optimized" [level=3] [ref=f51e488]
+              - paragraph [ref=f51e489]: Perfect for teachers taking attendance and grading in the classroom.
+            - generic [ref=f51e494]:
+              - heading "Full-Featured Web Dashboard" [level=3] [ref=f51e495]
+              - paragraph [ref=f51e496]: Comprehensive administrative tools and reporting on the desktop version.
+          - generic [ref=f51e497]:
+            - link "Explore Features" [ref=f51e498] [cursor=pointer]:
+              - /url: /features
+            - link "Book a Demo" [ref=f51e499] [cursor=pointer]:
+              - /url: /contact
+        - generic [ref=f51e501]:
+          - img "Mobile app interface" [ref=f51e510]
+          - img "Tablet interface" [ref=f51e513]
+          - img "Desktop interface" [ref=f51e521]
+      - generic [ref=f51e524]:
+        - generic [ref=f51e525]:
+          - heading "Experience Inteliplus ERP in Action" [level=2] [ref=f51e526]
+          - paragraph [ref=f51e527]: Schedule a personalized demo to see how our solution can transform your institution's management.
+        - generic [ref=f51e529]:
+          - heading "Book Your Free Demo" [level=3] [ref=f51e530]
+          - generic [ref=f51e531]:
+            - generic [ref=f51e532]:
+              - generic [ref=f51e533]: name
+              - textbox [ref=f51e534]
+            - generic [ref=f51e535]:
+              - generic [ref=f51e536]: email
+              - textbox [ref=f51e537]
+            - generic [ref=f51e538]:
+              - generic [ref=f51e539]: phone
+              - textbox [ref=f51e540]
+            - generic [ref=f51e541]:
+              - generic [ref=f51e542]: institution
+              - textbox [ref=f51e543]
+            - generic [ref=f51e544]:
+              - generic [ref=f51e545]: student Count
+              - combobox [ref=f51e546]:
+                - option "Select student count" [disabled] [selected]
+                - option "0-300 students"
+                - option "301-1000 students"
+                - option "1001-5000 students"
+                - option "5001+ students"
+            - paragraph [ref=f51e548]:
+              - text: Inteliplus is committed to your privacy. By submitting this form, you acknowledge Inteliplus uses your information in accordance with its Privacy Policy. You may unsubscribe from our communications at any time. To opt out, please email
+              - link "sales@inteliplus.in" [ref=f51e549] [cursor=pointer]:
+                - /url: mailto:sales@inteliplus.in
+            - button "Schedule My Demo" [ref=f51e550] [cursor=pointer]
+            - paragraph [ref=f51e551]:
+              - text: By submitting this form, you agree to our
+              - link "privacy policy" [ref=f51e552] [cursor=pointer]:
+                - /url: /privacy
+              - text: .
+    - contentinfo [ref=f51e553]:
+      - generic [ref=f51e554]:
+        - generic [ref=f51e555]:
+          - generic [ref=f51e556]:
+            - link "Inteliplus ERP Logo Inteliplus" [ref=f51e557] [cursor=pointer]:
+              - /url: /
+              - img "Inteliplus ERP Logo" [ref=f51e558]
+              - generic [ref=f51e559]: Inteliplus
+            - paragraph [ref=f51e560]: A complete solution for school, college, and university management streamlined, automated, and AI-powered!
+          - generic [ref=f51e561]:
+            - heading "Quick Links" [level=3] [ref=f51e562]
+            - list [ref=f51e563]:
+              - listitem [ref=f51e564]:
+                - link "Home" [ref=f51e565] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=f51e566]:
+                - link "About Us" [ref=f51e567] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=f51e568]:
+                - link "Our Products" [ref=f51e569] [cursor=pointer]:
+                  - /url: /products
+              - listitem [ref=f51e570]:
+                - link "Features" [ref=f51e571] [cursor=pointer]:
+                  - /url: /features
+              - listitem [ref=f51e572]:
+                - link "Contact" [ref=f51e573] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=f51e574]:
+            - heading "Products" [level=3] [ref=f51e575]
+            - list [ref=f51e576]:
+              - listitem [ref=f51e577]:
+                - link "School Management" [ref=f51e578] [cursor=pointer]:
+                  - /url: /products#school
+              - listitem [ref=f51e579]:
+                - link "College Management" [ref=f51e580] [cursor=pointer]:
+                  - /url: /products#college
+              - listitem [ref=f51e581]:
+                - link "University Management" [ref=f51e582] [cursor=pointer]:
+                  - /url: /products#university
+              - listitem [ref=f51e583]:
+                - link "All Features" [ref=f51e584] [cursor=pointer]:
+                  - /url: /features
+              - listitem [ref=f51e585]:
+                - link "Request a Demo" [ref=f51e586] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=f51e592]:
+            - heading "Contact Us" [level=3] [ref=f51e593]
+            - list [ref=f51e594]:
+              - listitem [ref=f51e595]:
+                - generic [ref=f51e599]: 6th floor, EA chambers tower, Whites Rd, Royapettah, Chennai, Tamil Nadu 600002
+              - listitem [ref=f51e600]:
+                - link "sales@inteliplus.in" [ref=f51e601] [cursor=pointer]:
+                  - /url: mailto:sales@inteliplus.in
+        - generic [ref=f51e606]:
+          - paragraph [ref=f51e607]: © 2026 Bizniz Advisory and Consultants Pvt Ltd. All rights reserved.
+          - generic [ref=f51e608]:
+            - link "Privacy Policy" [ref=f51e609] [cursor=pointer]:
+              - /url: /privacy
+            - link "Terms of Service" [ref=f51e610] [cursor=pointer]:
+              - /url: /terms
+  - alert [ref=f51e611]

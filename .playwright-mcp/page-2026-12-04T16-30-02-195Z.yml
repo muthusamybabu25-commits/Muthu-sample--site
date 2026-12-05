@@ -1,0 +1,177 @@
+- generic [active] [ref=f54e1]:
+  - generic [ref=f54e2]:
+    - banner [ref=f54e3]:
+      - navigation [ref=f54e5]:
+        - link "Inteliplus ERP Logo Inteliplus" [ref=f54e6] [cursor=pointer]:
+          - /url: /
+          - img "Inteliplus ERP Logo" [ref=f54e7]
+          - generic [ref=f54e8]: Inteliplus
+        - generic [ref=f54e9]:
+          - link "Home" [ref=f54e11] [cursor=pointer]:
+            - /url: /
+          - link "About" [ref=f54e13] [cursor=pointer]:
+            - /url: /about
+          - button "Products" [ref=f54e15] [cursor=pointer]
+          - button "Features" [ref=f54e19] [cursor=pointer]
+          - link "Pricing" [ref=f54e23] [cursor=pointer]:
+            - /url: /pricing
+          - link "Contact" [ref=f54e25] [cursor=pointer]:
+            - /url: /contact
+        - link "Book a Demo" [ref=f54e27] [cursor=pointer]:
+          - /url: /contact
+    - main [ref=f54e28]:
+      - generic [ref=f54e31]:
+        - heading "Get in Touch" [level=1] [ref=f54e32]
+        - paragraph [ref=f54e33]: Our team is ready to answer your questions about Inteliplus ERP and how it can transform your institution.
+      - generic [ref=f54e36]:
+        - generic [ref=f54e37]:
+          - heading "Contact Information" [level=2] [ref=f54e38]
+          - generic [ref=f54e39]:
+            - link [ref=f54e46] [cursor=pointer]:
+              - /url: mailto:sales@inteliplus.in
+              - heading "Email" [level=3] [ref=f54e47]
+              - paragraph [ref=f54e48]: sales@inteliplus.in
+            - generic [ref=f54e54]:
+              - heading "Office Address" [level=3] [ref=f54e55]
+              - paragraph [ref=f54e56]: 6th floor, EA chambers tower, Whites Rd, Royapettah,Chennai, Tamil Nadu 600002
+          - generic [ref=f54e57]:
+            - heading "How We Can Help" [level=3] [ref=f54e58]
+            - generic [ref=f54e63]:
+              - heading "Schedule a Demo" [level=4] [ref=f54e64]
+              - paragraph [ref=f54e65]: Get a personalized walkthrough of our ERP platform tailored to your institution's needs.
+            - generic [ref=f54e70]:
+              - heading "Technical Support" [level=4] [ref=f54e71]
+              - paragraph [ref=f54e72]: Our support team is available to help you with any technical queries or issues.
+            - generic [ref=f54e80]:
+              - heading "Partnership Inquiries" [level=4] [ref=f54e81]
+              - paragraph [ref=f54e82]: Interested in partnering with Inteliplus? We'd love to hear from you.
+        - generic [ref=f54e84]:
+          - heading "Send Us a Message" [level=2] [ref=f54e85]
+          - generic [ref=f54e86]:
+            - generic [ref=f54e87]:
+              - generic [ref=f54e88]:
+                - generic [ref=f54e89]: Full Name
+                - textbox "Full Name" [ref=f54e90]:
+                  - /placeholder: John Doe
+              - generic [ref=f54e91]:
+                - generic [ref=f54e92]: Email Address
+                - textbox "Email Address" [ref=f54e93]:
+                  - /placeholder: john@example.com
+            - generic [ref=f54e94]:
+              - generic [ref=f54e95]:
+                - generic [ref=f54e96]: Phone Number
+                - textbox "Phone Number" [ref=f54e97]:
+                  - /placeholder: +91 9876543210
+              - generic [ref=f54e98]:
+                - generic [ref=f54e99]: Institution Name
+                - textbox "Institution Name" [ref=f54e100]:
+                  - /placeholder: Harvard University
+            - generic [ref=f54e101]:
+              - generic [ref=f54e102]: Inquiry Type
+              - combobox "Inquiry Type" [ref=f54e103]:
+                - option "Request a Demo" [selected]
+                - option "Pricing Information"
+                - option "Technical Support"
+                - option "Partnership Inquiry"
+                - option "Other"
+            - generic [ref=f54e104]:
+              - generic [ref=f54e105]: Message
+              - textbox "Message" [ref=f54e106]:
+                - /placeholder: Tell us how we can help you...
+            - paragraph [ref=f54e108]:
+              - text: Inteliplus is committed to your privacy. By submitting this form, you acknowledge Inteliplus uses your information in accordance with its Privacy Policy. You may unsubscribe from our communications at any time. To opt out, please email
+              - link "sales@inteliplus.in" [ref=f54e109] [cursor=pointer]:
+                - /url: mailto:sales@inteliplus.in
+            - button "Send message" [ref=f54e110] [cursor=pointer]
+      - generic [ref=f54e112]:
+        - generic [ref=f54e113]:
+          - heading "Pricing Plans" [level=2] [ref=f54e114]
+          - paragraph [ref=f54e115]: Simple, transparent pricing for institutions of every size.
+        - generic [ref=f54e116]:
+          - generic [ref=f54e117]:
+            - heading "Standard" [level=3] [ref=f54e118]
+            - paragraph [ref=f54e119]: Pay only for the users you need.
+            - generic [ref=f54e120]: ₹200/ user / month
+            - list [ref=f54e121]:
+              - listitem [ref=f54e122]:
+                - generic [ref=f54e125]: Per-user pricing
+              - listitem [ref=f54e126]:
+                - generic [ref=f54e129]: Monthly billing
+              - listitem [ref=f54e130]:
+                - generic [ref=f54e133]: Scale up or down any time
+            - link "Book a Demo" [ref=f54e134] [cursor=pointer]:
+              - /url: /contact#contact-form
+          - generic [ref=f54e135]:
+            - heading "Enterprise" [level=3] [ref=f54e136]
+            - paragraph [ref=f54e137]: Bundle pricing for larger institutions.
+            - generic [ref=f54e138]: ₹10,000/ bundle
+            - list [ref=f54e139]:
+              - listitem [ref=f54e140]:
+                - generic [ref=f54e143]: Flat bundle pricing
+              - listitem [ref=f54e144]:
+                - generic [ref=f54e147]: Suited to multi-campus institutions
+              - listitem [ref=f54e148]:
+                - generic [ref=f54e151]: Tailored onboarding
+            - link "Contact Us" [ref=f54e152] [cursor=pointer]:
+              - /url: /contact#contact-form
+    - contentinfo [ref=f54e153]:
+      - generic [ref=f54e154]:
+        - generic [ref=f54e155]:
+          - generic [ref=f54e156]:
+            - link "Inteliplus ERP Logo Inteliplus" [ref=f54e157] [cursor=pointer]:
+              - /url: /
+              - img "Inteliplus ERP Logo" [ref=f54e158]
+              - generic [ref=f54e159]: Inteliplus
+            - paragraph [ref=f54e160]: A complete solution for school, college, and university management streamlined, automated, and AI-powered!
+          - generic [ref=f54e161]:
+            - heading "Quick Links" [level=3] [ref=f54e162]
+            - list [ref=f54e163]:
+              - listitem [ref=f54e164]:
+                - link "Home" [ref=f54e165] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=f54e166]:
+                - link "About Us" [ref=f54e167] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=f54e168]:
+                - link "Our Products" [ref=f54e169] [cursor=pointer]:
+                  - /url: /products
+              - listitem [ref=f54e170]:
+                - link "Features" [ref=f54e171] [cursor=pointer]:
+                  - /url: /features
+              - listitem [ref=f54e172]:
+                - link "Contact" [ref=f54e173] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=f54e174]:
+            - heading "Products" [level=3] [ref=f54e175]
+            - list [ref=f54e176]:
+              - listitem [ref=f54e177]:
+                - link "School Management" [ref=f54e178] [cursor=pointer]:
+                  - /url: /products#school
+              - listitem [ref=f54e179]:
+                - link "College Management" [ref=f54e180] [cursor=pointer]:
+                  - /url: /products#college
+              - listitem [ref=f54e181]:
+                - link "University Management" [ref=f54e182] [cursor=pointer]:
+                  - /url: /products#university
+              - listitem [ref=f54e183]:
+                - link "All Features" [ref=f54e184] [cursor=pointer]:
+                  - /url: /features
+              - listitem [ref=f54e185]:
+                - link "Request a Demo" [ref=f54e186] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=f54e192]:
+            - heading "Contact Us" [level=3] [ref=f54e193]
+            - list [ref=f54e194]:
+              - listitem [ref=f54e195]:
+                - generic [ref=f54e199]: 6th floor, EA chambers tower, Whites Rd, Royapettah, Chennai, Tamil Nadu 600002
+              - listitem [ref=f54e200]:
+                - link "sales@inteliplus.in" [ref=f54e201] [cursor=pointer]:
+                  - /url: mailto:sales@inteliplus.in
+        - generic [ref=f54e206]:
+          - paragraph [ref=f54e207]: © 2026 Bizniz Advisory and Consultants Pvt Ltd. All rights reserved.
+          - generic [ref=f54e208]:
+            - link "Privacy Policy" [ref=f54e209] [cursor=pointer]:
+              - /url: /privacy
+            - link "Terms of Service" [ref=f54e210] [cursor=pointer]:
+              - /url: /terms
+  - alert [ref=f54e211]

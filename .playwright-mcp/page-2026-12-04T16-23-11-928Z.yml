@@ -1,0 +1,134 @@
+- generic [active] [ref=f15e1]:
+  - generic [ref=f15e2]:
+    - banner [ref=f15e3]:
+      - navigation [ref=f15e5]:
+        - link "Inteliplus ERP Logo Inteliplus" [ref=f15e6] [cursor=pointer]:
+          - /url: /
+          - img "Inteliplus ERP Logo" [ref=f15e7]
+          - generic [ref=f15e8]: Inteliplus
+        - generic [ref=f15e9]:
+          - link "Home" [ref=f15e11] [cursor=pointer]:
+            - /url: /
+          - link "About" [ref=f15e13] [cursor=pointer]:
+            - /url: /about
+          - button "Products" [ref=f15e15] [cursor=pointer]
+          - button "Features" [ref=f15e19] [cursor=pointer]
+          - link "Pricing" [ref=f15e23] [cursor=pointer]:
+            - /url: /pricing
+          - link "Contact" [ref=f15e25] [cursor=pointer]:
+            - /url: /contact
+        - link "Book a Demo" [ref=f15e27] [cursor=pointer]:
+          - /url: /contact
+    - main [ref=f15e28]:
+      - generic [ref=f15e31]:
+        - heading "Privacy Policy" [level=1] [ref=f15e32]
+        - paragraph [ref=f15e33]: Bizniz Advisory and Consultants Pvt Ltd is committed to protecting your privacy and ensuring the security of your personal information.
+        - generic [ref=f15e34]:
+          - paragraph [ref=f15e35]: "Last Updated: November 24, 2026"
+          - heading "1. Introduction" [level=2] [ref=f15e36]
+          - paragraph [ref=f15e37]: Bizniz Advisory and Consultants Pvt Ltd ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how your personal information is collected, used, and disclosed by Bizniz Advisory and Consultants Pvt Ltd when you use our Inteliplus platform and related services (collectively, the "Services").
+          - paragraph [ref=f15e38]: By accessing or using our Services, you signify that you have read, understood, and agree to our collection, storage, use, and disclosure of your personal information as described in this Privacy Policy.
+          - heading "2. Information We Collect" [level=2] [ref=f15e39]
+          - paragraph [ref=f15e40]: "We collect information that you provide directly to us when you:"
+          - list [ref=f15e41]:
+            - listitem [ref=f15e42]: Register for an account
+            - listitem [ref=f15e43]: Use our educational management platform
+            - listitem [ref=f15e44]: Complete forms or surveys
+            - listitem [ref=f15e45]: Communicate with us
+            - listitem [ref=f15e46]: Upload content to our platform
+          - paragraph [ref=f15e47]: The types of information we may collect include your name, email address, password, school/institution affiliation, professional title, and any other information you choose to provide.
+          - heading "3. How We Use Your Information" [level=2] [ref=f15e48]
+          - paragraph [ref=f15e49]: "We use the information we collect for various purposes, including to:"
+          - list [ref=f15e50]:
+            - listitem [ref=f15e51]: Provide, maintain, and improve our Services
+            - listitem [ref=f15e52]: Process transactions and send related information
+            - listitem [ref=f15e53]: Send administrative information, such as updates, security alerts, and support messages
+            - listitem [ref=f15e54]: Respond to comments, questions, and requests
+            - listitem [ref=f15e55]: Analyze how you use our Services
+            - listitem [ref=f15e56]: Personalize your experience
+            - listitem [ref=f15e57]: Communicate about promotions, upcoming events, and other news about products and services
+          - heading "4. Sharing of Information" [level=2] [ref=f15e58]
+          - paragraph [ref=f15e59]: "We may share information about you as follows:"
+          - list [ref=f15e60]:
+            - listitem [ref=f15e61]: With vendors, consultants, and other service providers who need access to such information to carry out work on our behalf
+            - listitem [ref=f15e62]: In response to a request for information if we believe disclosure is in accordance with any applicable law, regulation, or legal process
+            - listitem [ref=f15e63]: If we believe your actions are inconsistent with our user agreements or policies, or to protect the rights, property, and safety of Bizniz Advisory and Consultants Pvt Ltd or others
+            - listitem [ref=f15e64]: In connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business by another company
+            - listitem [ref=f15e65]: With your consent or at your direction
+          - heading "5. Data Security" [level=2] [ref=f15e66]
+          - paragraph [ref=f15e67]: We take reasonable measures to help protect information about you from loss, theft, misuse, unauthorized access, disclosure, alteration, and destruction. However, no security system is impenetrable, and we cannot guarantee the security of our systems 100%.
+          - heading "6. Your Rights" [level=2] [ref=f15e68]
+          - paragraph [ref=f15e69]: "Depending on your location, you may have certain rights regarding your personal information, such as:"
+          - list [ref=f15e70]:
+            - listitem [ref=f15e71]: The right to access personal information we hold about you
+            - listitem [ref=f15e72]: The right to request that we update, correct, or delete your personal information
+            - listitem [ref=f15e73]: The right to object to processing of your personal information
+            - listitem [ref=f15e74]: The right to data portability
+          - paragraph [ref=f15e75]: To exercise any of these rights, please contact us at sales@inteliplus.in.
+          - heading "7. Children's Privacy" [level=2] [ref=f15e76]
+          - paragraph [ref=f15e77]: Our Services are not directed to children under 16. We do not knowingly collect personal information from children under 16. If we learn that we have collected personal information of a child under 16, we will take steps to delete such information as soon as possible.
+          - heading "8. Changes to this Privacy Policy" [level=2] [ref=f15e78]
+          - paragraph [ref=f15e79]: We may update this Privacy Policy from time to time. If we make material changes, we will notify you through the Services or by other means, such as email. We encourage you to review the Privacy Policy whenever you access the Services to stay informed about our information practices.
+          - heading "9. Contact Us" [level=2] [ref=f15e80]
+          - paragraph [ref=f15e81]: "If you have any questions about this Privacy Policy, please contact us at:Email: sales@inteliplus.inAddress: 6th floor, EA chambers tower, Whites Rd, Royapettah, Chennai, Tamil Nadu 600002"
+    - contentinfo [ref=f15e82]:
+      - generic [ref=f15e83]:
+        - generic [ref=f15e84]:
+          - generic [ref=f15e85]:
+            - link "Inteliplus ERP Logo Inteliplus" [ref=f15e86] [cursor=pointer]:
+              - /url: /
+              - img "Inteliplus ERP Logo" [ref=f15e87]
+              - generic [ref=f15e88]: Inteliplus
+            - paragraph [ref=f15e89]: A complete solution for school, college, and university management streamlined, automated, and AI-powered!
+          - generic [ref=f15e90]:
+            - heading "Quick Links" [level=3] [ref=f15e91]
+            - list [ref=f15e92]:
+              - listitem [ref=f15e93]:
+                - link "Home" [ref=f15e94] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=f15e95]:
+                - link "About Us" [ref=f15e96] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=f15e97]:
+                - link "Our Products" [ref=f15e98] [cursor=pointer]:
+                  - /url: /products
+              - listitem [ref=f15e99]:
+                - link "Features" [ref=f15e100] [cursor=pointer]:
+                  - /url: /features
+              - listitem [ref=f15e101]:
+                - link "Contact" [ref=f15e102] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=f15e103]:
+            - heading "Products" [level=3] [ref=f15e104]
+            - list [ref=f15e105]:
+              - listitem [ref=f15e106]:
+                - link "School Management" [ref=f15e107] [cursor=pointer]:
+                  - /url: /products#school
+              - listitem [ref=f15e108]:
+                - link "College Management" [ref=f15e109] [cursor=pointer]:
+                  - /url: /products#college
+              - listitem [ref=f15e110]:
+                - link "University Management" [ref=f15e111] [cursor=pointer]:
+                  - /url: /products#university
+              - listitem [ref=f15e112]:
+                - link "All Features" [ref=f15e113] [cursor=pointer]:
+                  - /url: /features
+              - listitem [ref=f15e114]:
+                - link "Request a Demo" [ref=f15e115] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=f15e121]:
+            - heading "Contact Us" [level=3] [ref=f15e122]
+            - list [ref=f15e123]:
+              - listitem [ref=f15e124]:
+                - generic [ref=f15e128]: 6th floor, EA chambers tower, Whites Rd, Royapettah, Chennai, Tamil Nadu 600002
+              - listitem [ref=f15e129]:
+                - link "sales@inteliplus.in" [ref=f15e130] [cursor=pointer]:
+                  - /url: mailto:sales@inteliplus.in
+        - generic [ref=f15e135]:
+          - paragraph [ref=f15e136]: © 2026 Bizniz Advisory and Consultants Pvt Ltd. All rights reserved.
+          - generic [ref=f15e137]:
+            - link "Privacy Policy" [ref=f15e138] [cursor=pointer]:
+              - /url: /privacy
+            - link "Terms of Service" [ref=f15e139] [cursor=pointer]:
+              - /url: /terms
+  - alert [ref=f15e140]

@@ -1,0 +1,105 @@
+{
+  "url": "https://www.inteliplus.in/products",
+  "title": "Inteliplus",
+  "description": "Inteliplus ERP for schools, colleges, universities and training institutes.",
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "ERP Solutions for Educational Excellence"
+    },
+    {
+      "tag": "H3",
+      "text": "School Management Software"
+    },
+    {
+      "tag": "H3",
+      "text": "College Management Software"
+    },
+    {
+      "tag": "H3",
+      "text": "University Management System"
+    },
+    {
+      "tag": "H2",
+      "text": "Pricing Plans"
+    },
+    {
+      "tag": "H3",
+      "text": "Standard"
+    },
+    {
+      "tag": "H3",
+      "text": "Enterprise"
+    },
+    {
+      "tag": "H2",
+      "text": "Not sure which solution is right for you?"
+    }
+  ],
+  "sections": [
+    {
+      "id": "",
+      "class": "pt-28 pb-16 md:pt-32 md:pb-20",
+      "heading": "ERP Solutions for Educational Excellence",
+      "text": "ERP Solutions for Educational Excellence Choose the perfect Inteliplus ERP package tailored to your institution's specific needs and goals."
+    },
+    {
+      "id": "",
+      "class": "py-16 bg-gray-50",
+      "heading": "School Management Software",
+      "text": "School Management Software A complete solution for K-12 schools of all sizes. Ideal for: Primary and Secondary Schools Key Features: Student Information System Attendance & Leave Management Fee Management & Online Payments Examination & Results Transport Management Library Management Parent-Teacher Communication Homework & Assignment Tracking Request Demo View Features College Management Software Comprehensive ERP for colleges and higher education institutions. Ideal for: Colleges and Institutes Key Features: Student Admission & Records Course Management Faculty Management Attendance & Timetable Fee Management & Accounting Examination Management Hostel & Infrastructure Placement Cell Management Request Demo View Features University Management System Enterprise-grade solution for large educational institutions. Ideal for: Universities and Multi-campus Institutions Key Features: Multi-Campus Management Department Administration Academic Program Management Research & Publication Tracking Faculty Performance Management Student Lifecycle Management Alumni Relations Enterprise Resource Planning Request Demo View Features"
+    },
+    {
+      "id": "pricing",
+      "class": "py-16 ",
+      "heading": "Pricing Plans",
+      "text": "Pricing Plans Simple, transparent pricing for institutions of every size. Standard Pay only for the users you need. ₹200/ user / month Per-user pricing Monthly billing Scale up or down any time Book a Demo Enterprise Bundle pricing for larger institutions. ₹10,000/ bundle Flat bundle pricing Suited to multi-campus institutions Tailored onboarding Contact Us"
+    },
+    {
+      "id": "",
+      "class": "py-16",
+      "heading": "Not sure which solution is right for you?",
+      "text": "Not sure which solution is right for you? Our team can help you select the perfect Inteliplus ERP package based on your institution's size, requirements, and budget. Get in touch for a personalized consultation. Contact Us"
+    }
+  ],
+  "mainText": "ERP Solutions for Educational Excellence Choose the perfect Inteliplus ERP package tailored to your institution's specific needs and goals. School Management Software A complete solution for K-12 schools of all sizes. Ideal for: Primary and Secondary Schools Key Features: Student Information System Attendance & Leave Management Fee Management & Online Payments Examination & Results Transport Management Library Management Parent-Teacher Communication Homework & Assignment Tracking Request Demo View Features College Management Software Comprehensive ERP for colleges and higher education institutions. Ideal for: Colleges and Institutes Key Features: Student Admission & Records Course Management Faculty Management Attendance & Timetable Fee Management & Accounting Examination Management Hostel & Infrastructure Placement Cell Management Request Demo View Features University Management System Enterprise-grade solution for large educational institutions. Ideal for: Universities and Multi-campus Institutions Key Features: Multi-Campus Management Department Administration Academic Program Management Research & Publication Tracking Faculty Performance Management Student Lifecycle Management Alumni Relations Enterprise Resource Planning Request Demo View Features Pricing Plans Simple, transparent pricing for institutions of every size. Standard Pay only for the users you need. ₹200/ user / month Per-user pricing Monthly billing Scale up or down any time Book a Demo Enterprise Bundle pricing for larger institutions. ₹10,000/ bundle Flat bundle pricing Suited to multi-campus institutions Tailored onboarding Contact Us Not sure which solution is right for you? Our team can help you select the perfect Inteliplus ERP package based on your institution's size, requirements, and budget. Get in touch for a personalized consultation. Contact Us",
+  "links": [
+    "https://www.inteliplus.in/",
+    "https://www.inteliplus.in/about",
+    "https://www.inteliplus.in/products#school",
+    "https://www.inteliplus.in/products#college",
+    "https://www.inteliplus.in/products#university",
+    "https://www.inteliplus.in/features/admission",
+    "https://www.inteliplus.in/features/fees",
+    "https://www.inteliplus.in/features/student",
+    "https://www.inteliplus.in/features/staff",
+    "https://www.inteliplus.in/features/exams",
+    "https://www.inteliplus.in/features/transport",
+    "https://www.inteliplus.in/features/attendance",
+    "https://www.inteliplus.in/features/admin",
+    "https://www.inteliplus.in/pricing",
+    "https://www.inteliplus.in/contact",
+    "https://www.inteliplus.in/features",
+    "https://www.inteliplus.in/contact#contact-form",
+    "https://www.inteliplus.in/products",
+    "mailto:sales@inteliplus.in",
+    "https://www.inteliplus.in/privacy",
+    "https://www.inteliplus.in/terms"
+  ],
+  "images": [
+    {
+      "alt": "Inteliplus ERP Logo",
+      "src": "https://www.inteliplus.in/_next/image?url=%2Flogo.png&w=32&q=75",
+      "width": 16,
+      "height": 41
+    },
+    {
+      "alt": "Inteliplus ERP Logo",
+      "src": "https://www.inteliplus.in/_next/image?url=%2Flogo.png&w=32&q=75",
+      "width": 16,
+      "height": 41
+    }
+  ],
+  "formControls": [],
+  "bodyBg": "rgb(255, 255, 255)"
+}

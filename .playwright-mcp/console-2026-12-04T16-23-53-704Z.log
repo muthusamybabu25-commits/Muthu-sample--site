@@ -1,0 +1,9 @@
+[     353ms] Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at rJ (https://www.biznizglobal.com/_next/static/immutable/chunks/2_21vrxi9ip81.js:1:62610)
+    at https://www.biznizglobal.com/_next/static/immutable/chunks/2_21vrxi9ip81.js:1:159929
+    at sy (https://www.biznizglobal.com/_next/static/immutable/chunks/2_21vrxi9ip81.js:1:163496)
+    at sh (https://www.biznizglobal.com/_next/static/immutable/chunks/2_21vrxi9ip81.js:1:154748)
+    at https://www.biznizglobal.com/_next/static/immutable/chunks/2_21vrxi9ip81.js:1:149566
+    at sr (https://www.biznizglobal.com/_next/static/immutable/chunks/2_21vrxi9ip81.js:1:149667)
+    at sq (https://www.biznizglobal.com/_next/static/immutable/chunks/2_21vrxi9ip81.js:1:176248)
+    at MessagePort.O (https://www.biznizglobal.com/_next/static/immutable/chunks/2_21vrxi9ip81.js:1:3356)

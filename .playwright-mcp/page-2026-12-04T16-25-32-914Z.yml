@@ -1,0 +1,114 @@
+- generic [active] [ref=f36e1]:
+  - generic [ref=f36e2]:
+    - banner [ref=f36e3]:
+      - navigation [ref=f36e5]:
+        - link "Inteliplus ERP Logo Inteliplus" [ref=f36e6] [cursor=pointer]:
+          - /url: /
+          - img "Inteliplus ERP Logo" [ref=f36e7]
+          - generic [ref=f36e8]: Inteliplus
+        - generic [ref=f36e9]:
+          - link "Home" [ref=f36e11] [cursor=pointer]:
+            - /url: /
+          - link "About" [ref=f36e13] [cursor=pointer]:
+            - /url: /about
+          - button "Products" [ref=f36e15] [cursor=pointer]
+          - button "Features" [ref=f36e19] [cursor=pointer]
+          - link "Pricing" [ref=f36e23] [cursor=pointer]:
+            - /url: /pricing
+          - link "Contact" [ref=f36e25] [cursor=pointer]:
+            - /url: /contact
+        - link "Book a Demo" [ref=f36e27] [cursor=pointer]:
+          - /url: /contact
+    - main [ref=f36e28]:
+      - generic [ref=f36e30]:
+        - generic [ref=f36e31]:
+          - heading "Pricing Plans" [level=2] [ref=f36e32]
+          - paragraph [ref=f36e33]: Simple, transparent pricing for institutions of every size.
+        - generic [ref=f36e34]:
+          - generic [ref=f36e35]:
+            - heading "Standard" [level=3] [ref=f36e36]
+            - paragraph [ref=f36e37]: Pay only for the users you need.
+            - generic [ref=f36e38]: ₹200/ user / month
+            - list [ref=f36e39]:
+              - listitem [ref=f36e40]:
+                - generic [ref=f36e43]: Per-user pricing
+              - listitem [ref=f36e44]:
+                - generic [ref=f36e47]: Monthly billing
+              - listitem [ref=f36e48]:
+                - generic [ref=f36e51]: Scale up or down any time
+            - link "Book a Demo" [ref=f36e52] [cursor=pointer]:
+              - /url: /contact#contact-form
+          - generic [ref=f36e53]:
+            - heading "Enterprise" [level=3] [ref=f36e54]
+            - paragraph [ref=f36e55]: Bundle pricing for larger institutions.
+            - generic [ref=f36e56]: ₹10,000/ bundle
+            - list [ref=f36e57]:
+              - listitem [ref=f36e58]:
+                - generic [ref=f36e61]: Flat bundle pricing
+              - listitem [ref=f36e62]:
+                - generic [ref=f36e65]: Suited to multi-campus institutions
+              - listitem [ref=f36e66]:
+                - generic [ref=f36e69]: Tailored onboarding
+            - link "Contact Us" [ref=f36e70] [cursor=pointer]:
+              - /url: /contact#contact-form
+    - contentinfo [ref=f36e71]:
+      - generic [ref=f36e72]:
+        - generic [ref=f36e73]:
+          - generic [ref=f36e74]:
+            - link "Inteliplus ERP Logo Inteliplus" [ref=f36e75] [cursor=pointer]:
+              - /url: /
+              - img "Inteliplus ERP Logo" [ref=f36e76]
+              - generic [ref=f36e77]: Inteliplus
+            - paragraph [ref=f36e78]: A complete solution for school, college, and university management streamlined, automated, and AI-powered!
+          - generic [ref=f36e79]:
+            - heading "Quick Links" [level=3] [ref=f36e80]
+            - list [ref=f36e81]:
+              - listitem [ref=f36e82]:
+                - link "Home" [ref=f36e83] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=f36e84]:
+                - link "About Us" [ref=f36e85] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=f36e86]:
+                - link "Our Products" [ref=f36e87] [cursor=pointer]:
+                  - /url: /products
+              - listitem [ref=f36e88]:
+                - link "Features" [ref=f36e89] [cursor=pointer]:
+                  - /url: /features
+              - listitem [ref=f36e90]:
+                - link "Contact" [ref=f36e91] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=f36e92]:
+            - heading "Products" [level=3] [ref=f36e93]
+            - list [ref=f36e94]:
+              - listitem [ref=f36e95]:
+                - link "School Management" [ref=f36e96] [cursor=pointer]:
+                  - /url: /products#school
+              - listitem [ref=f36e97]:
+                - link "College Management" [ref=f36e98] [cursor=pointer]:
+                  - /url: /products#college
+              - listitem [ref=f36e99]:
+                - link "University Management" [ref=f36e100] [cursor=pointer]:
+                  - /url: /products#university
+              - listitem [ref=f36e101]:
+                - link "All Features" [ref=f36e102] [cursor=pointer]:
+                  - /url: /features
+              - listitem [ref=f36e103]:
+                - link "Request a Demo" [ref=f36e104] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=f36e110]:
+            - heading "Contact Us" [level=3] [ref=f36e111]
+            - list [ref=f36e112]:
+              - listitem [ref=f36e113]:
+                - generic [ref=f36e117]: 6th floor, EA chambers tower, Whites Rd, Royapettah, Chennai, Tamil Nadu 600002
+              - listitem [ref=f36e118]:
+                - link "sales@inteliplus.in" [ref=f36e119] [cursor=pointer]:
+                  - /url: mailto:sales@inteliplus.in
+        - generic [ref=f36e124]:
+          - paragraph [ref=f36e125]: © 2026 Bizniz Advisory and Consultants Pvt Ltd. All rights reserved.
+          - generic [ref=f36e126]:
+            - link "Privacy Policy" [ref=f36e127] [cursor=pointer]:
+              - /url: /privacy
+            - link "Terms of Service" [ref=f36e128] [cursor=pointer]:
+              - /url: /terms
+  - alert [ref=f36e129]

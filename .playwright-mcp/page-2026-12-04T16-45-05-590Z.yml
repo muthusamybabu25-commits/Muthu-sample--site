@@ -1,0 +1,167 @@
+- generic [ref=f60e1]:
+  - complementary [ref=f60e2]:
+    - link "E EduFlow." [ref=f60e3] [cursor=pointer]:
+      - /url: ./
+      - generic [ref=f60e4]: E
+      - generic [ref=f60e5]: EduFlow.
+    - generic [ref=f60e6]: WORKSPACE
+    - navigation "Workspace" [ref=f60e7]:
+      - link "◫ Overview" [ref=f60e8] [cursor=pointer]:
+        - /url: "#overview"
+        - generic [ref=f60e9]: ◫
+        - text: Overview
+      - link "♧ Students" [ref=f60e10] [cursor=pointer]:
+        - /url: "#students"
+        - generic [ref=f60e11]: ♧
+        - text: Students
+      - link "◇ Admissions 18" [ref=f60e12] [cursor=pointer]:
+        - /url: "#admissions"
+        - generic [ref=f60e13]: ◇
+        - text: Admissions
+        - generic [ref=f60e14]: "18"
+      - link "▤ Fees" [ref=f60e15] [cursor=pointer]:
+        - /url: "#fees"
+        - generic [ref=f60e16]: ▤
+        - text: Fees
+      - link "▦ Attendance" [ref=f60e17] [cursor=pointer]:
+        - /url: "#attendance"
+        - generic [ref=f60e18]: ▦
+        - text: Attendance
+      - link "◷ Reports" [ref=f60e19] [cursor=pointer]:
+        - /url: "#reports"
+        - generic [ref=f60e20]: ◷
+        - text: Reports
+    - generic [ref=f60e21]:
+      - generic [ref=f60e22]:
+        - generic [ref=f60e23]: "N"
+        - generic [ref=f60e24]:
+          - strong [ref=f60e25]: North Campus
+          - generic [ref=f60e26]: 2026–27 academic year
+        - generic [ref=f60e27]: ⌄
+      - link "↗ Back to website" [ref=f60e28] [cursor=pointer]:
+        - /url: ./
+  - generic [ref=f60e29]:
+    - banner [ref=f60e30]:
+      - generic [ref=f60e31]:
+        - generic [ref=f60e32]: North Campus
+        - generic [ref=f60e33]: /
+        - strong [ref=f60e34]: Students
+      - generic [ref=f60e35]:
+        - generic [ref=f60e36]:
+          - text: ⌕
+          - searchbox "Search current view" [ref=f60e37]
+        - generic [ref=f60e38]: 4 Dec 2026
+        - button "Notifications" [ref=f60e39] [cursor=pointer]: ♧
+        - generic [ref=f60e41]:
+          - generic [ref=f60e42]: AM
+          - generic [ref=f60e43]:
+            - strong [ref=f60e44]: Aisha Mehta
+            - generic [ref=f60e45]: Administrator
+    - main [ref=f60e46]:
+      - generic [ref=f60e47]:
+        - generic [ref=f60e48]:
+          - text: EDUFLOW / WORKSPACE PREVIEW
+          - heading "Students" [level=1] [ref=f60e165]
+          - paragraph [ref=f60e50]: Every student record in one place.
+        - button "+ Add student" [active] [ref=f60e51] [cursor=pointer]
+      - generic [ref=f60e267]:
+        - generic [ref=f60e268]:
+          - heading "Student directory" [level=2] [ref=f60e269]
+          - button "Export CSV ↗" [ref=f60e270] [cursor=pointer]
+        - generic [ref=f60e271]:
+          - generic [ref=f60e272]: 7 students in this preview
+          - combobox "Filter grade" [ref=f60e273]:
+            - option "All grades" [selected]
+            - option "Grade 6"
+            - option "Grade 7"
+            - option "Grade 8"
+            - option "Grade 9"
+            - option "Grade 10"
+        - table [ref=f60e274]:
+          - rowgroup [ref=f60e275]:
+            - row [ref=f60e276]:
+              - columnheader "Student" [ref=f60e277]
+              - columnheader "ID" [ref=f60e278]
+              - columnheader "Grade" [ref=f60e279]
+              - columnheader "Attendance" [ref=f60e280]
+              - columnheader "Status" [ref=f60e281]
+              - columnheader [ref=f60e282]
+          - rowgroup [ref=f60e283]:
+            - row [ref=f60e284]:
+              - cell "TS Test Student" [ref=f60e285]:
+                - generic [ref=f60e286]:
+                  - generic [ref=f60e287]: TS
+                  - text: Test Student
+              - cell "ST-2407" [ref=f60e288]
+              - cell "Grade 8 A" [ref=f60e289]
+              - cell "—" [ref=f60e290]
+              - cell "Active" [ref=f60e291]
+              - cell [ref=f60e293]:
+                - button "View ↗" [ref=f60e294] [cursor=pointer]
+            - row [ref=f60e295]:
+              - cell "AR Ananya Rao" [ref=f60e296]:
+                - generic [ref=f60e297]:
+                  - generic [ref=f60e298]: AR
+                  - text: Ananya Rao
+              - cell "ST-2401" [ref=f60e299]
+              - cell "Grade 8 A" [ref=f60e300]
+              - cell "96%" [ref=f60e301]
+              - cell "Active" [ref=f60e302]
+              - cell [ref=f60e304]:
+                - button "View ↗" [ref=f60e305] [cursor=pointer]
+            - row [ref=f60e306]:
+              - cell "VS Vihaan Shah" [ref=f60e307]:
+                - generic [ref=f60e308]:
+                  - generic [ref=f60e309]: VS
+                  - text: Vihaan Shah
+              - cell "ST-2402" [ref=f60e310]
+              - cell "Grade 6 B" [ref=f60e311]
+              - cell "92%" [ref=f60e312]
+              - cell "Active" [ref=f60e313]
+              - cell [ref=f60e315]:
+                - button "View ↗" [ref=f60e316] [cursor=pointer]
+            - row [ref=f60e317]:
+              - cell "MK Meera Kapoor" [ref=f60e318]:
+                - generic [ref=f60e319]:
+                  - generic [ref=f60e320]: MK
+                  - text: Meera Kapoor
+              - cell "ST-2403" [ref=f60e321]
+              - cell "Grade 9 A" [ref=f60e322]
+              - cell "98%" [ref=f60e323]
+              - cell "Active" [ref=f60e324]
+              - cell [ref=f60e326]:
+                - button "View ↗" [ref=f60e327] [cursor=pointer]
+            - row [ref=f60e328]:
+              - cell "AN Arjun Nair" [ref=f60e329]:
+                - generic [ref=f60e330]:
+                  - generic [ref=f60e331]: AN
+                  - text: Arjun Nair
+              - cell "ST-2404" [ref=f60e332]
+              - cell "Grade 7 C" [ref=f60e333]
+              - cell "89%" [ref=f60e334]
+              - cell "Active" [ref=f60e335]
+              - cell [ref=f60e337]:
+                - button "View ↗" [ref=f60e338] [cursor=pointer]
+            - row [ref=f60e339]:
+              - cell "SI Sara Iyer" [ref=f60e340]:
+                - generic [ref=f60e341]:
+                  - generic [ref=f60e342]: SI
+                  - text: Sara Iyer
+              - cell "ST-2405" [ref=f60e343]
+              - cell "Grade 10 B" [ref=f60e344]
+              - cell "95%" [ref=f60e345]
+              - cell "Active" [ref=f60e346]
+              - cell [ref=f60e348]:
+                - button "View ↗" [ref=f60e349] [cursor=pointer]
+            - row [ref=f60e350]:
+              - cell "KD Kabir Das" [ref=f60e351]:
+                - generic [ref=f60e352]:
+                  - generic [ref=f60e353]: KD
+                  - text: Kabir Das
+              - cell "ST-2406" [ref=f60e354]
+              - cell "Grade 8 B" [ref=f60e355]
+              - cell "91%" [ref=f60e356]
+              - cell "Active" [ref=f60e357]
+              - cell [ref=f60e359]:
+                - button "View ↗" [ref=f60e360] [cursor=pointer]
+  - status: Test Student added to student records

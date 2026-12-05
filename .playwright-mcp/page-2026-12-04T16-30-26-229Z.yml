@@ -1,0 +1,147 @@
+- generic [active] [ref=f57e1]:
+  - alert [ref=f57e2]
+  - main [ref=f57e3]:
+    - navigation [ref=f57e4]:
+      - generic [ref=f57e5]:
+        - link "Bizniz Followers Bizniz" [ref=f57e6] [cursor=pointer]:
+          - /url: /
+          - img "Bizniz Followers" [ref=f57e7]
+          - generic [ref=f57e8]: Bizniz
+        - generic [ref=f57e9]:
+          - link "Services" [ref=f57e10] [cursor=pointer]:
+            - /url: /#services
+          - link "Pricing" [ref=f57e11] [cursor=pointer]:
+            - /url: /#pricing
+          - link "Contact" [ref=f57e12] [cursor=pointer]:
+            - /url: /contact
+          - link "Get Started" [ref=f57e13] [cursor=pointer]:
+            - /url: /contact
+    - generic [ref=f57e15]:
+      - generic [ref=f57e16]:
+        - link "Pricing" [ref=f57e17] [cursor=pointer]:
+          - /url: /#pricing
+        - generic [ref=f57e20]: Checkout
+      - heading "Complete Your Order" [level=1] [ref=f57e21]
+      - generic [ref=f57e22]:
+        - generic [ref=f57e24]:
+          - generic [ref=f57e25]:
+            - heading "1 Your Details" [level=2] [ref=f57e26]:
+              - generic [ref=f57e27]: "1"
+              - text: Your Details
+            - generic [ref=f57e28]:
+              - generic [ref=f57e29]:
+                - generic [ref=f57e30]: Full Name *
+                - textbox "John Doe" [ref=f57e31]
+              - generic [ref=f57e32]:
+                - generic [ref=f57e33]: Email Address *
+                - textbox "john@example.com" [ref=f57e34]
+              - generic [ref=f57e35]:
+                - generic [ref=f57e36]: Phone Number *
+                - textbox "+91 98765 43210" [ref=f57e37]
+              - generic [ref=f57e38]:
+                - generic [ref=f57e39]: Facebook Page URL *
+                - textbox "https://facebook.com/yourpage" [ref=f57e40]
+          - generic [ref=f57e41]:
+            - heading "2 Coupon Code (optional)" [level=2] [ref=f57e42]:
+              - generic [ref=f57e43]: "2"
+              - text: Coupon Code
+              - generic [ref=f57e44]: (optional)
+            - generic [ref=f57e45]:
+              - textbox "Enter coupon code" [ref=f57e50]
+              - button "Apply" [ref=f57e51] [cursor=pointer]
+          - generic [ref=f57e52]:
+            - heading "3 Confirm & Place Order" [level=2] [ref=f57e53]:
+              - generic [ref=f57e54]: "3"
+              - text: Confirm & Place Order
+            - generic [ref=f57e55] [cursor=pointer]:
+              - checkbox "I agree to the Terms & Conditions and Privacy Policy. I understand that delivery takes 24–48 hours." [ref=f57e56]
+              - generic [ref=f57e57]:
+                - text: I agree to the
+                - link "Terms & Conditions" [ref=f57e58]:
+                  - /url: "#"
+                - text: and
+                - link "Privacy Policy" [ref=f57e59]:
+                  - /url: "#"
+                - text: . I understand that delivery takes 24–48 hours.
+            - button "Place Order — ₹100" [ref=f57e60] [cursor=pointer]
+            - generic [ref=f57e64]:
+              - generic [ref=f57e65]: Secure Checkout
+              - generic [ref=f57e69]: Your data is safe
+        - generic [ref=f57e74]:
+          - heading "Order Summary" [level=2] [ref=f57e75]
+          - generic [ref=f57e81]:
+            - paragraph [ref=f57e82]: Facebook Followers
+            - paragraph [ref=f57e83]: Organic Growth Package
+          - generic [ref=f57e84]:
+            - generic [ref=f57e85]:
+              - generic [ref=f57e86]: Platform
+              - generic [ref=f57e87]: Facebook
+            - generic [ref=f57e88]:
+              - generic [ref=f57e89]: Followers
+              - generic [ref=f57e90]: "140"
+            - generic [ref=f57e91]:
+              - generic [ref=f57e92]: Delivery
+              - generic [ref=f57e93]: 24–48 hours
+            - generic [ref=f57e94]:
+              - generic [ref=f57e95]: Package Price
+              - generic [ref=f57e96]: ₹100
+          - generic [ref=f57e97]:
+            - generic [ref=f57e98]: Total
+            - generic [ref=f57e99]: ₹100
+          - generic [ref=f57e100]:
+            - generic [ref=f57e101]: 100% Organic Followers
+            - generic [ref=f57e106]: No Password Required
+            - generic [ref=f57e111]: 24-48 Hour Delivery
+            - generic [ref=f57e116]: Money-Back Guarantee
+    - generic [ref=f57e121]:
+      - generic [ref=f57e123]:
+        - generic [ref=f57e124]:
+          - link "Bizniz Followers Bizniz" [ref=f57e125] [cursor=pointer]:
+            - /url: /
+            - img "Bizniz Followers" [ref=f57e126]
+            - generic [ref=f57e127]: Bizniz
+          - paragraph [ref=f57e128]: Your trusted partner for organic social media growth. We help businesses and influencers grow their Instagram, Facebook & LinkedIn presence with real followers.
+          - generic [ref=f57e129]:
+            - link "Instagram" [ref=f57e130] [cursor=pointer]:
+              - /url: "#"
+            - link "Facebook" [ref=f57e135] [cursor=pointer]:
+              - /url: "#"
+            - link "LinkedIn" [ref=f57e138] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f57e143]:
+          - heading "Services" [level=4] [ref=f57e144]
+          - list [ref=f57e145]:
+            - listitem [ref=f57e146]:
+              - link "Instagram Followers" [ref=f57e147] [cursor=pointer]:
+                - /url: /#pricing
+            - listitem [ref=f57e148]:
+              - link "Facebook Followers" [ref=f57e149] [cursor=pointer]:
+                - /url: /#pricing
+            - listitem [ref=f57e150]:
+              - link "LinkedIn Followers" [ref=f57e151] [cursor=pointer]:
+                - /url: /#pricing
+            - listitem [ref=f57e152]:
+              - link "Digital Marketing" [ref=f57e153] [cursor=pointer]:
+                - /url: /#pricing
+            - listitem [ref=f57e154]:
+              - link "Custom Packages" [ref=f57e155] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=f57e156]:
+          - heading "Get In Touch" [level=4] [ref=f57e157]
+          - paragraph [ref=f57e158]: Have questions about our services? Need a custom package? We're here to help you grow.
+          - link "Contact Us →" [ref=f57e159] [cursor=pointer]:
+            - /url: /contact
+            - text: Contact Us
+            - generic [ref=f57e160]: →
+          - generic [ref=f57e161]: Safe & Trusted Service
+      - generic [ref=f57e166]:
+        - paragraph [ref=f57e167]: © 2026 Bizniz. All Rights Reserved.
+        - generic [ref=f57e168]:
+          - link "Privacy Policy" [ref=f57e169] [cursor=pointer]:
+            - /url: /privacy-policy
+          - generic [ref=f57e170]: •
+          - link "Terms & Conditions" [ref=f57e171] [cursor=pointer]:
+            - /url: /terms-and-conditions
+          - generic [ref=f57e172]: •
+          - link "Refund Policy" [ref=f57e173] [cursor=pointer]:
+            - /url: /refund-policy

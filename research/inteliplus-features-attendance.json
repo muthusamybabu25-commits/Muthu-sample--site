@@ -1,0 +1,109 @@
+{
+  "url": "https://www.inteliplus.in/features/attendance",
+  "title": "Inteliplus",
+  "description": "Inteliplus ERP for schools, colleges, universities and training institutes.",
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Attendance Management"
+    },
+    {
+      "tag": "H2",
+      "text": "Advanced Attendance Tracking Solutions"
+    },
+    {
+      "tag": "H3",
+      "text": "Biometric Integration"
+    },
+    {
+      "tag": "H3",
+      "text": "RFID Card Support"
+    },
+    {
+      "tag": "H3",
+      "text": "Mobile Attendance"
+    },
+    {
+      "tag": "H3",
+      "text": "Automated Reports"
+    },
+    {
+      "tag": "H3",
+      "text": "Parent Notifications"
+    },
+    {
+      "tag": "H3",
+      "text": "Additional Benefits"
+    },
+    {
+      "tag": "H2",
+      "text": "Ready to Transform Your Attendance Management?"
+    }
+  ],
+  "sections": [
+    {
+      "id": "",
+      "class": "pt-28 pb-16 md:pt-32 md:pb-20 bg-gradient-blue",
+      "heading": "Attendance Management",
+      "text": "Attendance Management Track attendance efficiently with multiple methods and gain valuable insights through analytics."
+    },
+    {
+      "id": "",
+      "class": "py-16",
+      "heading": "Advanced Attendance Tracking Solutions",
+      "text": "Advanced Attendance Tracking Solutions Our Attendance Management system provides multiple methods to track and manage attendance for students and staff with powerful analytics and reporting. Biometric Integration Capture attendance using fingerprint, face recognition, or iris scanning for enhanced security. RFID Card Support Quick and efficient attendance recording using RFID cards and readers. Mobile Attendance Allow teachers to mark attendance directly from their mobile devices with geo-fencing capabilities. Automated Reports Generate daily, weekly, and monthly attendance reports automatically. Parent Notifications Instantly notify parents about their child's attendance status. Schedule a Demo Back to Features Additional Benefits Leave management Attendance analytics Compliance reporting Absence tracking Trend analysis Custom attendance policies"
+    },
+    {
+      "id": "",
+      "class": "py-16 bg-gray-50",
+      "heading": "Ready to Transform Your Attendance Management?",
+      "text": "Ready to Transform Your Attendance Management? Join hundreds of educational institutions that have streamlined their attendance tracking with Inteliplus ERP. Book Your Personalized Demo"
+    }
+  ],
+  "mainText": "Attendance Management Track attendance efficiently with multiple methods and gain valuable insights through analytics. Advanced Attendance Tracking Solutions Our Attendance Management system provides multiple methods to track and manage attendance for students and staff with powerful analytics and reporting. Biometric Integration Capture attendance using fingerprint, face recognition, or iris scanning for enhanced security. RFID Card Support Quick and efficient attendance recording using RFID cards and readers. Mobile Attendance Allow teachers to mark attendance directly from their mobile devices with geo-fencing capabilities. Automated Reports Generate daily, weekly, and monthly attendance reports automatically. Parent Notifications Instantly notify parents about their child's attendance status. Schedule a Demo Back to Features Additional Benefits Leave management Attendance analytics Compliance reporting Absence tracking Trend analysis Custom attendance policies Ready to Transform Your Attendance Management? Join hundreds of educational institutions that have streamlined their attendance tracking with Inteliplus ERP. Book Your Personalized Demo",
+  "links": [
+    "https://www.inteliplus.in/",
+    "https://www.inteliplus.in/about",
+    "https://www.inteliplus.in/products#school",
+    "https://www.inteliplus.in/products#college",
+    "https://www.inteliplus.in/products#university",
+    "https://www.inteliplus.in/features/admission",
+    "https://www.inteliplus.in/features/fees",
+    "https://www.inteliplus.in/features/student",
+    "https://www.inteliplus.in/features/staff",
+    "https://www.inteliplus.in/features/exams",
+    "https://www.inteliplus.in/features/transport",
+    "https://www.inteliplus.in/features/attendance",
+    "https://www.inteliplus.in/features/admin",
+    "https://www.inteliplus.in/pricing",
+    "https://www.inteliplus.in/contact",
+    "https://www.inteliplus.in/contact?inquiry=demo",
+    "https://www.inteliplus.in/features",
+    "https://www.inteliplus.in/products",
+    "mailto:sales@inteliplus.in",
+    "https://www.inteliplus.in/privacy",
+    "https://www.inteliplus.in/terms"
+  ],
+  "images": [
+    {
+      "alt": "Inteliplus ERP Logo",
+      "src": "https://www.inteliplus.in/_next/image?url=%2Flogo.png&w=32&q=75",
+      "width": 16,
+      "height": 41
+    },
+    {
+      "alt": "Attendance Dashboard",
+      "src": "https://www.inteliplus.in/_next/image?url=%2Fattendance.png&w=1200&q=75",
+      "width": 600,
+      "height": 312
+    },
+    {
+      "alt": "Inteliplus ERP Logo",
+      "src": "https://www.inteliplus.in/_next/image?url=%2Flogo.png&w=32&q=75",
+      "width": 16,
+      "height": 41
+    }
+  ],
+  "formControls": [],
+  "bodyBg": "rgb(255, 255, 255)"
+}
